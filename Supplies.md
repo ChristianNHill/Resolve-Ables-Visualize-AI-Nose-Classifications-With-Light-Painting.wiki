@@ -1,5 +1,8 @@
 # For this project you'll need to purchase:
 
+![F2DVD34L9WSLMRC](https://user-images.githubusercontent.com/22805894/201590768-9295321b-5688-430a-a886-7486c2124136.jpeg)
+
+
 1x [Seeed Studio Wio Terminal](https://www.seeedstudio.com/Wio-Terminal-p-4509.html)
 
 1x [Grove Multichannel Gas Sensor](https://www.seeedstudio.com/Grove-Multichannel-Gas-Sensor-v2-p-4569.html?queryID=0697122c4e559ea8141e4c4ab569bcde&objectID=4569&indexName=bazaar_retailer_products)
