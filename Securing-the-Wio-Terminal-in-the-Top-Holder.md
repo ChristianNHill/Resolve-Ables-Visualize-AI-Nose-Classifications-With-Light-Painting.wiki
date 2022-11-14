@@ -1,5 +1,3 @@
-## Securing the Wio Terminal in the Top Holder
-
 Securing the Wio Terminal in the top housing is a bit of a dance. I recommend first pressing the side of the terminal with the blue button into the holder first: 
 
 ![F2C8Y86L9WSLMR3](https://user-images.githubusercontent.com/22805894/201591235-a3e6d806-4df8-4ac3-b86e-f0af3116037a.jpeg)
