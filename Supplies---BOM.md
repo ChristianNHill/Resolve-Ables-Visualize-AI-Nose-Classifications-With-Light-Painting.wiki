@@ -20,9 +20,9 @@
 
 1x sewing thread (I used stainless steel thread)
 
-1x Wio Terminal Holder Top Printed in TPU filament (File below)
+1x Wio Terminal Holder Top Printed in TPU filament (located in the main GitHub repository)
 
-1x Wio Terminal Bottom Plate Printed in TPU filament (File below)
+1x Wio Terminal Bottom Plate Printed in TPU filament (located in the main GitHub repository)
 
-1x Sensor Nose Holder Printed in PLA or PETG filament (File below) - [This file is a remix of user Deniz KINIK's "Human Nose" STL on GrabCAD](https://grabcad.com/library/human-nose-2/details?folder_id=10318534)
+1x Sensor Nose Holder Printed in PLA or PETG filament (located in the main GitHub repository) - [This file is a remix of user Deniz KINIK's "Human Nose" STL on GrabCAD](https://grabcad.com/library/human-nose-2/details?folder_id=10318534)
 
